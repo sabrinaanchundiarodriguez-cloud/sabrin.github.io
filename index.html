@@ -1,0 +1,562 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>LALISA - Official Fan Page</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #100D12;
+    color: #F8EDF1;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 25px;
+}
+
+/* CONTENEDOR */
+
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+    background: #1B171D;
+    border: 1px solid #713047;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 0 30px #8E2848;
+}
+
+/* MENU */
+
+.menu {
+    background: #29151F;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    border-bottom: 3px solid #D94369;
+}
+
+.menu a {
+    color: #F1A4BA;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 12px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #FFFFFF;
+    text-shadow: 0 0 10px #F04C76;
+}
+
+/* PORTADA */
+
+.portada {
+    margin-top: 25px;
+    min-height: 390px;
+    border-radius: 15px;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.15),
+    rgba(0,0,0,.75)),
+    url("lisa.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 35px;
+}
+
+.portada h1 {
+    font-family: Georgia;
+    font-size: 75px;
+    letter-spacing: 12px;
+    color: white;
+    margin: 0;
+    text-shadow: 0 0 15px #E43C67;
+}
+
+.portada p {
+    color: #FFD5E0;
+    letter-spacing: 4px;
+}
+
+/* TITULOS */
+
+h2 {
+    color: #F16A8B;
+    font-family: Georgia;
+    border-left: 5px solid #D94369;
+    padding-left: 15px;
+}
+
+h3 {
+    color: #E8A5B8;
+}
+
+p {
+    color: #E9DDE2;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #713047;
+    margin: 30px 0;
+}
+
+/* SECCIONES */
+
+.seccion {
+    background: #251C24;
+    padding: 22px;
+    border-radius: 13px;
+    margin-top: 22px;
+    border: 1px solid #492637;
+}
+
+.destacado {
+    background: #371522;
+    padding: 18px;
+    border-radius: 12px;
+    border-left: 4px solid #EF4B72;
+}
+
+/* IMAGENES */
+
+.foto {
+    display: block;
+    width: 380px;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
+    border: 2px solid #C74465;
+    box-shadow: 0 0 15px #7E2945;
+}
+
+/* TABLA */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    background: #241A22;
+}
+
+th {
+    background: #A92E4D;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    color: #F5E7EC;
+    padding: 13px;
+    border: 1px solid #754052;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #39212D;
+}
+
+tr:hover {
+    background: #572638;
+}
+
+/* VIDEOS Y SPOTIFY */
+
+video {
+    max-width: 100%;
+    border: 2px solid #D94369;
+    border-radius: 12px;
+}
+
+iframe {
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+a {
+    color: #F28BA7;
+}
+
+/* FORMULARIO */
+
+.formulario {
+    background: #291B25;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+input, textarea {
+    background: #171319;
+    color: white;
+    border: 1px solid #C54B6B;
+    border-radius: 7px;
+    padding: 11px;
+    width: 95%;
+}
+
+input[type="submit"] {
+    background: #C32F54;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    width: auto;
+    padding: 13px 30px;
+}
+
+input[type="submit"]:hover {
+    background: #F05278;
+}
+
+/* PIE DE PAGINA */
+
+.pie {
+    text-align: center;
+    padding: 20px;
+    color: #E7A0B5;
+    letter-spacing: 2px;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media screen and (max-width: 650px) {
+    body {
+        padding: 8px;
+    }
+
+    .contenedor {
+        padding: 12px;
+    }
+
+    .menu a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .portada {
+        min-height: 280px;
+        padding: 15px;
+    }
+
+    .portada h1 {
+        font-size: 40px;
+        letter-spacing: 5px;
+    }
+
+    table {
+        font-size: 11px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<!-- MENU -->
+
+<div class="menu">
+
+<a href="#inicio">INICIO</a>
+<a href="#biografia">BIOGRAFÍA</a>
+<a href="#galeria">GALERÍA</a>
+<a href="#videos">VIDEOS</a>
+<a href="#spotify">SPOTIFY</a>
+<a href="#contacto">CONTACTO</a>
+
+</div>
+
+<!-- INICIO -->
+
+<a name="inicio"></a>
+
+<div class="portada">
+
+<p>THE QUEEN OF K-POP</p>
+
+<h1>LALISA</h1>
+
+<p>MUSIC • STYLE • POWER</p>
+
+</div>
+
+<div class="seccion">
+
+<p>
+Bienvenido al portal web informativo dedicado a la vida,
+trayectoria y talento musical de <b>Lalisa Manobal</b>,
+conocida mundialmente como <b>LISA</b>. Es una cantante,
+rapera, bailarina y actriz tailandesa que alcanzó la fama
+internacional como integrante del reconocido grupo
+<b>BLACKPINK</b>. En esta página podrás conocer sus inicios,
+sus éxitos musicales y su crecimiento como artista solista.
+</p>
+
+</div>
+
+<hr>
+
+<!-- BIOGRAFIA -->
+
+<a name="biografia"></a>
+
+<div class="seccion">
+
+<h2>Biografía y Trayectoria Artística</h2>
+
+<p>
+Lalisa Manobal nació el <u>27 de marzo de 1997</u>
+en la provincia de Buriram, Tailandia. Desde pequeña
+mostró interés por la música y el baile, participando
+en diferentes actividades artísticas. Su talento para
+la danza le permitió destacar desde muy joven.
+</p>
+
+<p>
+En 2011 se trasladó a Corea del Sur para convertirse
+en aprendiz de la empresa YG Entertainment. Después
+de varios años de preparación, debutó en 2016 como
+integrante de <b>BLACKPINK</b>, junto a Jisoo, Jennie
+y Rosé.
+</p>
+
+<p>
+En septiembre de 2021 inició su carrera como solista
+con su primer álbum sencillo <i>LALISA</i>, que incluye
+las canciones "LALISA" y "MONEY". Posteriormente
+lanzó nuevos éxitos como "ROCKSTAR" y "NEW WOMAN".
+En 2025 publicó su primer álbum de estudio llamado
+<b>ALTER EGO</b>.
+</p>
+
+<h3>Logros y Éxitos de su Carrera</h3>
+
+<div class="destacado">
+
+<ul>
+<li><b>BLACKPINK:</b> Reconocimiento internacional
+como rapera y bailarina del grupo.</li>
+
+<li><b>Debut solista:</b> Lanzamiento de LALISA
+en 2021.</li>
+
+<li><b>Éxito internacional:</b> Sus canciones
+MONEY y LALISA alcanzaron gran popularidad.</li>
+
+<li><b>LLOUD:</b> En 2024 fundó su compañía
+de gestión artística.</li>
+
+<li><b>ALTER EGO:</b> En 2025 presentó su primer
+álbum de estudio como solista.</li>
+</ul>
+
+</div>
+
+</div>
+
+<hr>
+
+<!-- GALERIA -->
+
+<a name="galeria"></a>
+
+<div class="seccion">
+
+<h2>Galería y Discografía Destacada</h2>
+
+<img src="lisa.jpg" class="foto"
+alt="Fotografía de LISA">
+
+<p align="center">
+<i>Fotografía de la cantante tailandesa LISA.</i>
+</p>
+
+<h3 align="center">Álbumes y Canciones Destacadas</h3>
+
+<table>
+
+<tr>
+<th>ÁLBUM / PRODUCCIÓN</th>
+<th>AÑO</th>
+<th>CANCIONES DESTACADAS</th>
+</tr>
+
+<tr>
+<td><b>LALISA</b></td>
+<td>2021</td>
+<td>LALISA, MONEY</td>
+</tr>
+
+<tr>
+<td><b>ROCKSTAR</b></td>
+<td>2024</td>
+<td>ROCKSTAR</td>
+</tr>
+
+<tr>
+<td><b>NEW WOMAN</b></td>
+<td>2024</td>
+<td>NEW WOMAN (feat. Rosalía)</td>
+</tr>
+
+<tr>
+<td><b>ALTER EGO</b></td>
+<td>2025</td>
+<td>BORN AGAIN, ROCKSTAR,
+FXCK UP THE WORLD</td>
+</tr>
+
+</table>
+
+</div>
+
+<hr>
+
+<!-- VIDEOS -->
+
+<a name="videos"></a>
+
+<div class="seccion">
+
+<h2>Videos y Enlaces de Interés</h2>
+
+<p align="center">
+Reproductor de video de la cantante LISA:
+</p>
+
+<p align="center">
+<video src="historia.mp4" width="480"
+height="280" controls>
+</video>
+</p>
+
+<h3>Enlaces web recomendados</h3>
+
+<ul>
+
+<li>
+Instagram:
+<a href="https://www.instagram.com/lalalalisa_m/"
+target="_blank">@lalalalisa_m</a>
+</li>
+
+<li>
+Sitio oficial:
+<a href="https://www.lalisaofficial.com/"
+target="_blank">LISA Official</a>
+</li>
+
+</ul>
+
+</div>
+
+<hr>
+
+<!-- SPOTIFY -->
+
+<a name="spotify"></a>
+
+<div class="seccion">
+
+<h2 align="center">Escucha su Música en Spotify</h2>
+
+<p align="center">
+Disfruta de las canciones y los álbumes de LISA
+directamente desde Spotify.
+</p>
+
+<p align="center">
+
+<iframe
+src="https://open.spotify.com/embed/artist/5L1lO4eRHmJ7a0Q6csE5cT"
+width="85%"
+height="352"
+frameborder="0"
+allowfullscreen=""
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+loading="lazy">
+</iframe>
+
+</p>
+
+</div>
+
+<hr>
+
+<!-- CONTACTO -->
+
+<a name="contacto"></a>
+
+<div class="seccion">
+
+<h2>Formulario de Contacto y Opinión</h2>
+
+<p>
+¡Déjanos conocer tus gustos y tu opinión sobre LISA!
+</p>
+
+<form class="formulario">
+
+<p>
+<b>Nombre Completo:</b><br>
+<input type="text" size="30">
+</p>
+
+<p>
+<b>Correo Electrónico:</b><br>
+<input type="email" size="30">
+</p>
+
+<p>
+<b>Canción Favorita:</b><br>
+<input type="text" size="30">
+</p>
+
+<p>
+<b>Tu Comentario:</b><br>
+<textarea rows="4"></textarea>
+</p>
+
+<input type="submit" value="Enviar Formulario">
+
+</form>
+
+</div>
+
+<br>
+
+<!-- PIE -->
+
+<div class="pie">
+
+<h2>LALISA MANOBAL</h2>
+
+<p align="center">
+MUSIC • STYLE • PASSION
+<br>
+Página web dedicada a LISA.
+<br>
+© 2026 - Todos los derechos reservados.
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
